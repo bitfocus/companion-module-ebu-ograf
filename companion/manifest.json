@@ -1,18 +1,18 @@
 {
 	"$schema": "../node_modules/@companion-module/base/assets/manifest.schema.json",
 	"type": "connection",
-	"id": "your-module-name",
-	"name": "your-module-name",
-	"shortname": "module-shortname",
-	"description": "A short one line description of your module",
-	"version": "0.0.0",
+	"id": "generic-ograf",
+	"name": "OGraf Server API",
+	"shortname": "ograf",
+	"description": "Control OGraf graphics on any server implementing the OGraf Server API: load, play, stop, update, custom actions",
+	"version": "0.1.0",
 	"license": "MIT",
-	"repository": "git+https://github.com/bitfocus/companion-module-your-module-name.git",
-	"bugs": "https://github.com/bitfocus/companion-module-your-module-name/issues",
+	"repository": "git+https://github.com/bitfocus/companion-module-generic-ograf.git",
+	"bugs": "https://github.com/bitfocus/companion-module-generic-ograf/issues",
 	"maintainers": [
 		{
-			"name": "Your name",
-			"email": "Your email"
+			"name": "JeLuF",
+			"email": "jens.l.frank@gmail.com"
 		}
 	],
 	"runtime": {
@@ -22,7 +22,7 @@
 		"entrypoint": "../dist/main.js"
 	},
 	"legacyIds": [],
-	"manufacturer": "Your company",
-	"products": ["Your product"],
-	"keywords": []
+	"manufacturer": "Generic",
+	"products": ["OGraf"],
+	"keywords": ["ograf", "ebu", "graphics", "overlay", "obs", "vmix", "lower third", "streaming"]
 }
