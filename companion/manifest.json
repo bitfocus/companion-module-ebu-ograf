@@ -1,18 +1,18 @@
 {
 	"$schema": "../node_modules/@companion-module/base/assets/manifest.schema.json",
 	"type": "connection",
-	"id": "generic-ograf",
+	"id": "ebu-ograf",
 	"name": "OGraf Server API",
 	"shortname": "ograf",
 	"description": "Control OGraf graphics on any server implementing the OGraf Server API: load, play, stop, update, custom actions",
 	"version": "0.1.0",
 	"license": "MIT",
-	"repository": "git+https://github.com/bitfocus/companion-module-generic-ograf.git",
-	"bugs": "https://github.com/bitfocus/companion-module-generic-ograf/issues",
+	"repository": "git+https://github.com/bitfocus/companion-module-ebu-ograf.git",
+	"bugs": "https://github.com/bitfocus/companion-module-ebu-ograf/issues",
 	"maintainers": [
 		{
 			"name": "JeLuF",
-			"email": "jens.l.frank@gmail.com"
+			"email": "jeluf@mormo.org"
 		}
 	],
 	"runtime": {
